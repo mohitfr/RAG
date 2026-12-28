@@ -8,6 +8,7 @@ dependencies = [
     "chromadb>=1.5.9",
     "docx2txt>=0.10",
     "faiss-cpu>=1.16.1",
+    "ipykernel>=7.4.0",
     "jq>=1.13.0",
     "langchain>=1.7.1",
     "langchain-community>=0.4.2",
