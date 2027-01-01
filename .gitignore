@@ -22,7 +22,7 @@ dist/
 *.egg-info/
 
 # Local vector databases & RAG data (uncomment if storing locally)
-# chroma_db/
+chroma_db/
 # faiss_index/
 # *.sqlite3
 # data/
